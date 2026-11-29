@@ -238,9 +238,8 @@
     try {
       const tl = gsap.timeline({ defaults: { ease: "power3.out" } });
       tl.from(".hero-visual", { clipPath: "inset(0 0 100% 0 round 32px)", duration: 1.1, clearProps: "clipPath" }, 0)
-        .from(".hero-anim", { autoAlpha: 0, y: 26, duration: 0.7, stagger: 0.12, clearProps: "all" }, 0.15)
-        .from(".hero-route", { autoAlpha: 0, y: 20, duration: 0.7, clearProps: "all" }, 0.8);
-    } catch (e) { gsap.set(".hero-visual, .hero-anim, .hero-route", { clearProps: "all" }); }
+        .from(".hero-anim", { autoAlpha: 0, y: 26, duration: 0.7, stagger: 0.12, clearProps: "all" }, 0.15);
+} catch (e) { gsap.set(".hero-visual, .hero-anim", { clearProps: "all" }); }
   };
 
   // Counters: only real numbers taken from data.js
