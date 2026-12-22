@@ -119,7 +119,7 @@ const drivers = [
   {
     id: "driver-02",                                   // keep unique, do not change after sharing links
     name: "Kiran Menasinkai",               // EDIT: driver's full name
-    photo: "assets/images/drivers/Driver-02.jpg",      // EDIT: put the photo at this path
+    photo: "assets/images/drivers/Driver-002.jpg",      // EDIT: put the photo at this path
     shortBio: "Add driver introduction",                // EDIT: 1–2 sentences about the driver
     experience: "10",                       // EDIT: e.g. "8 years of driving experience"
     languages: ["kannada","Hindi"],                        // EDIT: e.g. ["Kannada", "Hindi", "English"]
